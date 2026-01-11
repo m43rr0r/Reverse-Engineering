@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earning Pro Bd - Admin Login</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body data-page="admin-login">
+    <header>
+      <div class="logo"><i class="fa-solid fa-shield-halved"></i> Earning Pro Bd Admin</div>
+    </header>
+    <main class="container">
+      <section class="hero">
+        <h1>Admin Sign In</h1>
+        <p>Manage earnings, users, and withdrawals securely.</p>
+      </section>
+      <div class="card">
+        <form id="adminLoginForm" class="grid two">
+          <div>
+            <label>Email</label>
+            <input type="email" name="email" required />
+          </div>
+          <div>
+            <label>Password</label>
+            <input type="password" name="password" required />
+          </div>
+          <div style="align-self: end;">
+            <button type="submit">Login</button>
+          </div>
+        </form>
+        <div id="message"></div>
+      </div>
+    </main>
+    <div class="footer">Earning Pro Bd Admin Console</div>
+    <script src="../assets/js/admin.js"></script>
+  </body>
+</html>

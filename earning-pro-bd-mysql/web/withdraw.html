@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earning Pro Bd - Withdraw</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body data-page="withdraw">
+    <header>
+      <div class="logo"><i class="fa-solid fa-coins"></i> Earning Pro Bd</div>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="earn.html">Earn</a>
+        <a href="#" id="logout">Logout</a>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="hero">
+        <h1>Request a withdrawal</h1>
+        <p>Minimum withdrawal: 10 coins (10 BDT).</p>
+      </section>
+      <div class="grid two">
+        <div class="card">
+          <form id="withdrawForm" class="grid">
+            <div>
+              <label>Method</label>
+              <select name="method" required>
+                <option value="BKASH">bKash</option>
+                <option value="NAGAD">Nagad</option>
+                <option value="CRYPTO">Crypto Wallet</option>
+              </select>
+            </div>
+            <div>
+              <label>Account / Wallet</label>
+              <input type="text" name="account" required />
+            </div>
+            <div>
+              <label>Amount (coins)</label>
+              <input type="number" name="amountCoins" min="10" required />
+            </div>
+            <div>
+              <button type="submit">Submit Request</button>
+            </div>
+          </form>
+          <div id="message"></div>
+        </div>
+        <div class="card">
+          <h2>Withdrawal history</h2>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>Account</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="withdrawHistory"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+    <div class="footer">Secure offers. Trusted withdrawals. Powered by Earning Pro Bd.</div>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

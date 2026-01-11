@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earning Pro Bd - Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body data-page="dashboard">
+    <header>
+      <div class="logo"><i class="fa-solid fa-coins"></i> Earning Pro Bd</div>
+      <nav>
+        <a href="earn.html">Earn</a>
+        <a href="withdraw.html">Withdraw</a>
+        <a href="#" id="logout">Logout</a>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="hero">
+        <h1>Your earnings dashboard</h1>
+        <p>Track your balance and recent rewards.</p>
+      </section>
+      <div class="grid two">
+        <div class="card">
+          <h2>Balance</h2>
+          <p id="balance">Loading...</p>
+          <span class="badge">1 coin = 1 BDT</span>
+        </div>
+        <div class="card">
+          <h2>Secure earnings</h2>
+          <p>Only verified offer postbacks credit your account. Demo credits are for testing only.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top: 24px;">
+        <h2>Recent ledger</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>Amount</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="ledger"></tbody>
+        </table>
+      </div>
+      <div id="message"></div>
+    </main>
+    <div class="footer">Secure offers. Trusted withdrawals. Powered by Earning Pro Bd.</div>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

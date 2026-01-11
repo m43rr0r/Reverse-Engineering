@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earning Pro Bd - Admin Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body data-page="admin-dashboard">
+    <header>
+      <div class="logo"><i class="fa-solid fa-shield-halved"></i> Earning Pro Bd Admin</div>
+      <nav>
+        <a href="#" id="adminLogout">Logout</a>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="hero">
+        <h1>Admin overview</h1>
+        <p>Monitor platform health, user balances, and withdrawal requests.</p>
+      </section>
+      <div id="stats" class="grid two"></div>
+      <div class="card" style="margin-top: 24px;">
+        <h2>Latest users</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Username</th>
+              <th>Balance</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="users"></tbody>
+        </table>
+      </div>
+      <div class="card" style="margin-top: 24px;">
+        <h2>Pending withdrawals</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>User</th>
+              <th>Method</th>
+              <th>Account</th>
+              <th>Amount</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="withdrawals"></tbody>
+        </table>
+      </div>
+      <div id="message"></div>
+    </main>
+
+    <div class="modal" id="adjustModal">
+      <div class="card">
+        <h2>Adjust balance</h2>
+        <form id="adjustForm" class="grid">
+          <div>
+            <label>Amount (coins)</label>
+            <input type="number" name="amountCoins" required />
+          </div>
+          <div>
+            <label>Note</label>
+            <input type="text" name="note" required />
+          </div>
+          <div style="display: flex; gap: 12px;">
+            <button type="submit">Apply Adjustment</button>
+            <button type="button" id="closeModal">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer">Earning Pro Bd Admin Console</div>
+    <script src="../assets/js/admin.js"></script>
+  </body>
+</html>

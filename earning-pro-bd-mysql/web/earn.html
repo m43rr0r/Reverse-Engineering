@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earning Pro Bd - Earn</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body data-page="earn">
+    <header>
+      <div class="logo"><i class="fa-solid fa-coins"></i> Earning Pro Bd</div>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="withdraw.html">Withdraw</a>
+        <a href="#" id="logout">Logout</a>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="hero">
+        <h1>Earn coins securely</h1>
+        <p>Real offers are credited only via secure server-to-server postbacks.</p>
+      </section>
+      <div class="grid two">
+        <div class="card">
+          <h2>Demo earn</h2>
+          <p>This button adds 1 coin for local testing.</p>
+          <button id="demoEarn">Complete Demo Offer</button>
+          <div id="message"></div>
+        </div>
+        <div class="card">
+          <h2>Postback model</h2>
+          <p>
+            Earning Pro Bd credits users only when a trusted offer provider calls our secure postback endpoint with a
+            valid signature. This prevents ad fraud and ensures every coin is verified.
+          </p>
+          <p><strong>Provider URL:</strong> /api/postback/complete?userId=123&eventId=abc&sig=HMAC</p>
+        </div>
+      </div>
+    </main>
+    <div class="footer">Secure offers. Trusted withdrawals. Powered by Earning Pro Bd.</div>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
